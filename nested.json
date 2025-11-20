@@ -1,0 +1,283 @@
+
+[
+  {
+    "id": "u_001",
+    "firstName": "Liam",
+    "lastName": "Harrison",
+    "username": "liamh",
+    "email": "liam.harrison@example.com",
+    "phone": "+1-415-555-0123",
+    "dob": "1990-04-12",
+    "address": {
+      "street": "412 Redwood Ave",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94107",
+      "country": "USA"
+    },
+    "registeredAt": "2022-06-15T09:23:00Z",
+    "lastLogin": "2025-11-18T16:12:45Z",
+    "isActive": true,
+    "roles": ["user", "editor"],
+    "preferences": {
+      "newsletter": true,
+      "notifications": "mentions",
+      "theme": "dark"
+    },
+    "bio": "Product designer who loves coffee and weekend hikes.",
+    "avatarUrl": "https://example.com/avatars/u_001.png",
+    "credits": 120
+  },
+  {
+    "id": "u_002",
+    "firstName": "Ava",
+    "lastName": "Martinez",
+    "username": "avam",
+    "email": "ava.martinez@example.com",
+    "phone": "+1-212-555-0199",
+    "dob": "1986-11-30",
+    "address": {
+      "street": "88 West 21st St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10010",
+      "country": "USA"
+    },
+    "registeredAt": "2020-01-08T14:05:00Z",
+    "lastLogin": "2025-11-19T08:42:10Z",
+    "isActive": true,
+    "roles": ["user", "moderator"],
+    "preferences": {
+      "newsletter": false,
+      "notifications": "all",
+      "theme": "light"
+    },
+    "bio": "Community moderator and amateur baker.",
+    "avatarUrl": "https://example.com/avatars/u_002.png",
+    "credits": 450
+  },
+  {
+    "id": "u_003",
+    "firstName": "Noah",
+    "lastName": "Singh",
+    "username": "noah_s",
+    "email": "noah.singh@example.net",
+    "phone": "+44-20-7946-0123",
+    "dob": "1995-07-21",
+    "address": {
+      "street": "14 Baker Street",
+      "city": "London",
+      "state": "Greater London",
+      "zip": "NW1 6XE",
+      "country": "UK"
+    },
+    "registeredAt": "2021-03-22T07:50:00Z",
+    "lastLogin": "2025-11-20T07:05:00Z",
+    "isActive": false,
+    "roles": ["user"],
+    "preferences": {
+      "newsletter": true,
+      "notifications": "none",
+      "theme": "dark"
+    },
+    "bio": "Freelance developer and chess enthusiast.",
+    "avatarUrl": "https://example.com/avatars/u_003.png",
+    "credits": 30
+  },
+  {
+    "id": "u_004",
+    "firstName": "Maya",
+    "lastName": "Kim",
+    "username": "mayak",
+    "email": "maya.kim@example.org",
+    "phone": "+82-2-555-0147",
+    "dob": "1992-02-03",
+    "address": {
+      "street": "22 Han River Rd",
+      "city": "Seoul",
+      "state": "Seoul",
+      "zip": "04524",
+      "country": "South Korea"
+    },
+    "registeredAt": "2019-09-09T18:12:00Z",
+    "lastLogin": "2025-10-30T12:00:00Z",
+    "isActive": true,
+    "roles": ["user", "admin"],
+    "preferences": {
+      "newsletter": true,
+      "notifications": "mentions",
+      "theme": "light"
+    },
+    "bio": "Operations lead, runner, and cat person.",
+    "avatarUrl": "https://example.com/avatars/u_004.png",
+    "credits": 980
+  },
+  {
+    "id": "u_005",
+    "firstName": "Ethan",
+    "lastName": "Garcia",
+    "username": "egarcia",
+    "email": "ethan.garcia@example.com",
+    "phone": "+1-305-555-0110",
+    "dob": "1988-09-14",
+    "address": {
+      "street": "309 Ocean Drive",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33139",
+      "country": "USA"
+    },
+    "registeredAt": "2023-02-11T11:30:00Z",
+    "lastLogin": "2025-11-15T20:45:22Z",
+    "isActive": true,
+    "roles": ["user", "contributor"],
+    "preferences": {
+      "newsletter": false,
+      "notifications": "mentions",
+      "theme": "dark"
+    },
+    "bio": "Photographer and open-water swimmer.",
+    "avatarUrl": "https://example.com/avatars/u_005.png",
+    "credits": 210
+  },
+  {
+    "id": "u_006",
+    "firstName": "Sofia",
+    "lastName": "Rossi",
+    "username": "sofiar",
+    "email": "sofia.rossi@example.it",
+    "phone": "+39-06-555-0177",
+    "dob": "1998-12-05",
+    "address": {
+      "street": "7 Via dei Condotti",
+      "city": "Rome",
+      "state": "RM",
+      "zip": "00186",
+      "country": "Italy"
+    },
+    "registeredAt": "2024-05-05T09:00:00Z",
+    "lastLogin": "2025-11-10T13:22:11Z",
+    "isActive": true,
+    "roles": ["user"],
+    "preferences": {
+      "newsletter": true,
+      "notifications": "all",
+      "theme": "light"
+    },
+    "bio": "UX researcher who enjoys travel and pasta.",
+    "avatarUrl": "https://example.com/avatars/u_006.png",
+    "credits": 75
+  },
+  {
+    "id": "u_007",
+    "firstName": "Oliver",
+    "lastName": "Nguyen",
+    "username": "olivern",
+    "email": "oliver.nguyen@example.com",
+    "phone": "+61-2-5550-1234",
+    "dob": "1984-01-19",
+    "address": {
+      "street": "19 Harbour St",
+      "city": "Sydney",
+      "state": "NSW",
+      "zip": "2000",
+      "country": "Australia"
+    },
+    "registeredAt": "2018-12-01T21:40:00Z",
+    "lastLogin": "2025-11-17T05:55:30Z",
+    "isActive": false,
+    "roles": ["user", "support"],
+    "preferences": {
+      "newsletter": false,
+      "notifications": "none",
+      "theme": "dark"
+    },
+    "bio": "Customer support lead and weekend surfer.",
+    "avatarUrl": "https://example.com/avatars/u_007.png",
+    "credits": 0
+  },
+  {
+    "id": "u_008",
+    "firstName": "Isabella",
+    "lastName": "Fernandez",
+    "username": "isabellaf",
+    "email": "isabella.fernandez@example.mx",
+    "phone": "+52-55-5550-2002",
+    "dob": "1993-06-27",
+    "address": {
+      "street": "145 Avenida Reforma",
+      "city": "Mexico City",
+      "state": "CDMX",
+      "zip": "06600",
+      "country": "Mexico"
+    },
+    "registeredAt": "2021-10-20T10:10:00Z",
+    "lastLogin": "2025-11-19T22:01:05Z",
+    "isActive": true,
+    "roles": ["user", "creator"],
+    "preferences": {
+      "newsletter": true,
+      "notifications": "all",
+      "theme": "light"
+    },
+    "bio": "Content creator and salsa dancer.",
+    "avatarUrl": "https://example.com/avatars/u_008.png",
+    "credits": 640
+  },
+  {
+    "id": "u_009",
+    "firstName": "Lucas",
+    "lastName": "Petrov",
+    "username": "lucasp",
+    "email": "lucas.petrov@example.ru",
+    "phone": "+7-495-555-0188",
+    "dob": "1991-03-03",
+    "address": {
+      "street": "3 Arbat St",
+      "city": "Moscow",
+      "state": "MOW",
+      "zip": "119019",
+      "country": "Russia"
+    },
+    "registeredAt": "2017-07-07T07:07:00Z",
+    "lastLogin": "2025-11-01T09:14:55Z",
+    "isActive": true,
+    "roles": ["user", "tester"],
+    "preferences": {
+      "newsletter": false,
+      "notifications": "mentions",
+      "theme": "dark"
+    },
+    "bio": "QA engineer and board game collector.",
+    "avatarUrl": "https://example.com/avatars/u_009.png",
+    "credits": 15
+  },
+  {
+    "id": "u_010",
+    "firstName": "Chloe",
+    "lastName": "Dubois",
+    "username": "chloed",
+    "email": "chloe.dubois@example.fr",
+    "phone": "+33-1-5555-0140",
+    "dob": "1996-08-08",
+    "address": {
+      "street": "12 Rue de la Paix",
+      "city": "Paris",
+      "state": "Île-de-France",
+      "zip": "75002",
+      "country": "France"
+    },
+    "registeredAt": "2020-04-04T12:00:00Z",
+    "lastLogin": "2025-11-16T11:11:11Z",
+    "isActive": true,
+    "roles": ["user", "analyst"],
+    "preferences": {
+      "newsletter": true,
+      "notifications": "all",
+      "theme": "light"
+    },
+    "bio": "Data analyst who bakes on Sundays.",
+    "avatarUrl": "https://example.com/avatars/u_010.png",
+    "credits": 305
+  }
+]

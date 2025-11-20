@@ -1,0 +1,19 @@
+{
+  "name": "toon",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@byjohann/toon": "^0.6.0",
+    "@toon-format/toon": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.9.1"
+  }
+}
